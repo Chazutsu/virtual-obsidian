@@ -39,8 +39,8 @@
     "format:check": "oxfmt --check src/ tests/"
   },
   "devDependencies": {
-    "oxfmt": "^0.72.0",
-    "oxlint": "^1.48.0",
+    "oxfmt": "^0.85.0",
+    "oxlint": "^1.100.0",
     "typescript": "6.0.3"
   }
 }
